@@ -4,27 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>FM Edits | Video Editing, Graphic Design, Social Media Posters & Web Development Studio</title>
-    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Plus Jakarta Sans, Inter & Noto Nastaliq Urdu -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@400;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
     <script>
         tailwind.config = {
             theme: {
                 extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'Noto Nastaliq Urdu', 'sans-serif'],
-                        display: ['Plus Jakarta Sans', 'Noto Nastaliq Urdu', 'sans-serif'],
-                    },
-                    colors: {
-                        obsidian: { 950: '#0F172A', 900: '#1E293B', 850: '#F1F5F9', 800: '#E2E8F0', 700: '#CBD5E1' },
-                        brandBlue: '#2563EB', brandBlueHover: '#1D4ED8', cyanGlow: '#2563EB', amberGold: '#D97706',
-                    }
+                    fontFamily: { sans: ['Inter', 'Noto Nastaliq Urdu', 'sans-serif'], display: ['Plus Jakarta Sans', 'Noto Nastaliq Urdu', 'sans-serif'] },
+                    colors: { obsidian: { 950: '#0F172A', 900: '#1E293B', 850: '#F1F5F9', 800: '#E2E8F0', 700: '#CBD5E1' }, brandBlue: '#2563EB', brandBlueHover: '#1D4ED8', cyanGlow: '#2563EB', amberGold: '#D97706' }
                 }
             }
         }
@@ -34,12 +24,7 @@
         ::-webkit-scrollbar-track { background: #F1F5F9; }
         ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 9999px; }
         ::-webkit-scrollbar-thumb:hover { background: #2563EB; }
-        body {
-            background-color: #F8FAFC;
-            background-image:
-                radial-gradient(circle at 18% 0%, rgba(37, 99, 235, 0.055) 0%, transparent 45%),
-                radial-gradient(circle at 85% 12%, rgba(15, 23, 42, 0.03) 0%, transparent 42%);
-        }
+        body { background-color: #F8FAFC; background-image: radial-gradient(circle at 18% 0%, rgba(37, 99, 235, 0.055) 0%, transparent 45%), radial-gradient(circle at 85% 12%, rgba(15, 23, 42, 0.03) 0%, transparent 42%); }
         .architectural-dots { background-image: radial-gradient(rgba(15, 23, 42, 0.065) 1px, transparent 1px); background-size: 36px 36px; }
         .agency-card { background: #FFFFFF; border: 1px solid #E2E8F0; box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04), 0 12px 32px -8px rgba(15, 23, 42, 0.06); }
         .agency-card-hover:hover { border-color: #CBD5E1; box-shadow: 0 4px 12px rgba(15, 23, 42, 0.06), 0 20px 40px -12px rgba(15, 23, 42, 0.09); }
@@ -55,7 +40,6 @@
         <div class="absolute top-24 -right-32 w-[34rem] h-[26rem] bg-slate-900/[0.025] rounded-full blur-3xl"></div>
     </div>
 
-    <!-- HEADER -->
     <header class="sticky top-0 z-40 bg-white/90 backdrop-blur-xl border-b border-slate-200/90">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
@@ -63,11 +47,7 @@
                     <div class="w-11 h-11 rounded-xl bg-gradient-to-br from-[#2563EB] via-blue-500 to-slate-900 p-[2px] shadow-sm transition-transform duration-300 group-hover:scale-105">
                         <div class="w-full h-full bg-[#0F172A] rounded-[10px] flex items-center justify-center">
                             <svg class="w-7 h-7" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <defs>
-                                    <linearGradient id="fmStudioGrad" x1="3" y1="5" x2="33" y2="31" gradientUnits="userSpaceOnUse">
-                                        <stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#2563EB"/>
-                                    </linearGradient>
-                                </defs>
+                                <defs><linearGradient id="fmStudioGrad" x1="3" y1="5" x2="33" y2="31" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#60A5FA"/><stop offset="100%" stop-color="#2563EB"/></linearGradient></defs>
                                 <path d="M5 9H16V12.5H9V16.5H14.5V20H9V27H5V9Z" fill="url(#fmStudioGrad)"/>
                                 <path d="M18 9H22L25.5 17.5L29 9H33V27H29.2V15.5L26.2 22.5H24.8L21.8 15.5V27H18V9Z" fill="#FFFFFF"/>
                             </svg>
@@ -91,22 +71,16 @@
 
                 <div class="flex items-center gap-2 sm:gap-2.5">
                     <button id="langToggleBtn" onclick="toggleSiteLanguage()" class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-slate-50 hover:bg-slate-100 border border-slate-200 text-xs sm:text-sm font-bold text-slate-800 transition-all cursor-pointer">
-                        <i class="fa-solid fa-globe text-[#2563EB]"></i>
-                        <span id="langToggleText">اردو</span>
+                        <i class="fa-solid fa-globe text-[#2563EB]"></i><span id="langToggleText">اردو</span>
                     </button>
-
                     <div id="auth-nav" class="flex items-center gap-2">
                         <button onclick="openAuthModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-display font-bold text-xs sm:text-sm transition-all cursor-pointer shadow-xs">
-                            <i class="fa-solid fa-user-lock text-blue-400"></i>
-                            <span data-i18n="btnClientLogin">Client Login</span>
+                            <i class="fa-solid fa-user-lock text-blue-400"></i><span data-i18n="btnClientLogin">Client Login</span>
                         </button>
                     </div>
-
                     <a href="#order-builder" class="hidden md:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-display font-bold text-sm transition-all shadow-sm shadow-blue-600/20">
-                        <i class="fa-solid fa-bolt text-xs"></i>
-                        <span data-i18n="headerStartOrder">Start Order</span>
+                        <i class="fa-solid fa-bolt text-xs"></i><span data-i18n="headerStartOrder">Start Order</span>
                     </a>
-
                     <button onclick="toggleMobileNav()" aria-label="Open Menu" class="xl:hidden p-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 hover:text-[#2563EB]">
                         <i class="fa-solid fa-bars text-lg"></i>
                     </button>
@@ -127,7 +101,6 @@
     </header>
 
     <main id="top" class="relative z-10">
-
         <!-- HERO -->
         <section class="relative pt-12 pb-20 lg:pt-20 lg:pb-28 architectural-dots border-b border-slate-200">
             <div class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
@@ -146,27 +119,15 @@
                         <div class="space-y-2.5 pt-1">
                             <div class="text-xs font-bold uppercase tracking-wider text-slate-500" data-i18n="heroQuickSelectLabel">Quick Select — What do you want built today?</div>
                             <div class="flex flex-wrap items-center justify-center lg:justify-start gap-2.5">
-                                <button onclick="selectServiceAndScroll('Video Editing')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs">
-                                    <i class="fa-solid fa-film text-[#2563EB]"></i><span data-i18n="srvVideo">Video Editing</span>
-                                </button>
-                                <button onclick="selectServiceAndScroll('Graphic Design')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs">
-                                    <i class="fa-solid fa-pen-nib text-amber-600"></i><span data-i18n="srvGraphic">Graphic Design</span>
-                                </button>
-                                <button onclick="selectServiceAndScroll('Social Media Posters')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs">
-                                    <i class="fa-solid fa-image text-[#2563EB]"></i><span data-i18n="srvPoster">Social Media Posters</span>
-                                </button>
-                                <button onclick="selectServiceAndScroll('Web Development')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs">
-                                    <i class="fa-solid fa-code text-indigo-600"></i><span data-i18n="srvWeb">Web Development</span>
-                                </button>
+                                <button onclick="selectServiceAndScroll('Video Editing')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs"><i class="fa-solid fa-film text-[#2563EB]"></i><span data-i18n="srvVideo">Video Editing</span></button>
+                                <button onclick="selectServiceAndScroll('Graphic Design')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs"><i class="fa-solid fa-pen-nib text-amber-600"></i><span data-i18n="srvGraphic">Graphic Design</span></button>
+                                <button onclick="selectServiceAndScroll('Social Media Posters')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs"><i class="fa-solid fa-image text-[#2563EB]"></i><span data-i18n="srvPoster">Social Media Posters</span></button>
+                                <button onclick="selectServiceAndScroll('Web Development')" class="px-4 py-2.5 rounded-xl bg-white hover:bg-[#2563EB] hover:text-white border border-slate-200 hover:border-[#2563EB] text-xs sm:text-sm font-bold text-slate-800 transition-all flex items-center gap-2 cursor-pointer shadow-xs"><i class="fa-solid fa-code text-indigo-600"></i><span data-i18n="srvWeb">Web Development</span></button>
                             </div>
                         </div>
                         <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-3.5 pt-2">
-                            <a href="#order-builder" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-display font-bold text-sm sm:text-base transition-all flex items-center justify-center gap-2 shadow-md shadow-blue-600/20">
-                                <i class="fa-solid fa-wand-magic-sparkles"></i><span data-i18n="heroBtnBuild">Build Custom Order</span>
-                            </a>
-                            <a href="https://wa.me/923286374407?text=Assalam-o-Alaikum%20FM%20Edits!%20Mujhe%20apnay%20project%20ke%20liye%20order%20place%20karna%20hai." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white font-display font-bold text-sm sm:text-base transition-all flex items-center justify-center gap-2 shadow-md shadow-emerald-600/15">
-                                <i class="fa-brands fa-whatsapp text-lg"></i><span data-i18n="heroBtnWa">WhatsApp: 0328-6374407</span>
-                            </a>
+                            <a href="#order-builder" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#2563EB] hover:bg-[#1D4ED8] text-white font-display font-bold text-sm sm:text-base transition-all flex items-center justify-center gap-2 shadow-md shadow-blue-600/20"><i class="fa-solid fa-wand-magic-sparkles"></i><span data-i18n="heroBtnBuild">Build Custom Order</span></a>
+                            <a href="https://wa.me/923286374407?text=Assalam-o-Alaikum%20FM%20Edits!%20Mujhe%20apnay%20project%20ke%20liye%20order%20place%20karna%20hai." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-7 py-3.5 rounded-xl bg-[#059669] hover:bg-[#047857] text-white font-display font-bold text-sm sm:text-base transition-all flex items-center justify-center gap-2 shadow-md shadow-emerald-600/15"><i class="fa-brands fa-whatsapp text-lg"></i><span data-i18n="heroBtnWa">WhatsApp: 0328-6374407</span></a>
                         </div>
                         <div class="grid grid-cols-3 gap-4 pt-6 border-t border-slate-200 max-w-xl mx-auto lg:mx-0">
                             <div><div class="font-display text-lg sm:text-xl font-extrabold text-slate-900">48h Express</div><div class="text-xs text-slate-500 font-medium" data-i18n="metric1">Rapid Delivery</div></div>
@@ -175,14 +136,10 @@
                         </div>
                     </div>
 
-                    <!-- Quick Order Launchpad -->
                     <div class="lg:col-span-5">
                         <div class="agency-card rounded-3xl p-6 sm:p-7 cyan-shadow space-y-5">
                             <div class="flex items-center justify-between pb-4 border-b border-slate-200">
-                                <div class="flex items-center gap-2.5">
-                                    <span class="w-2.5 h-2.5 rounded-full bg-[#059669] animate-pulse"></span>
-                                    <span class="font-display font-extrabold text-sm text-slate-900 uppercase tracking-wide" data-i18n="launchpadTitle">Quick Order Launchpad</span>
-                                </div>
+                                <div class="flex items-center gap-2.5"><span class="w-2.5 h-2.5 rounded-full bg-[#059669] animate-pulse"></span><span class="font-display font-extrabold text-sm text-slate-900 uppercase tracking-wide" data-i18n="launchpadTitle">Quick Order Launchpad</span></div>
                                 <span class="px-2.5 py-0.5 rounded-md bg-blue-50 border border-blue-200 text-[#2563EB] text-[11px] font-bold">INSTANT QUOTE</span>
                             </div>
                             <div class="space-y-2">
@@ -199,19 +156,12 @@
                                 <input type="text" id="launchpadQuickNote" oninput="syncLaunchpadToBuilder()" placeholder="e.g. YouTube video edit, brand logo, sale poster..." class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-900 placeholder-slate-400 text-xs focus:outline-none focus:border-[#2563EB] focus:bg-white transition-colors">
                             </div>
                             <div class="p-3.5 rounded-2xl bg-[#0F172A] border border-slate-800 space-y-1.5">
-                                <div class="text-[10px] font-bold uppercase tracking-wider text-blue-400 flex items-center justify-between">
-                                    <span data-i18n="launchpadPreviewTag">Auto-Generated Order Message:</span>
-                                    <span class="text-slate-400">FM Edits</span>
-                                </div>
+                                <div class="text-[10px] font-bold uppercase tracking-wider text-blue-400 flex items-center justify-between"><span data-i18n="launchpadPreviewTag">Auto-Generated Order Message:</span><span class="text-slate-400">FM Edits</span></div>
                                 <p id="launchpadMessagePreview" class="text-xs text-slate-200 leading-relaxed line-clamp-3"></p>
                             </div>
                             <div class="grid grid-cols-2 gap-2.5 pt-1">
-                                <a id="launchpadWaBtn" href="https://wa.me/923286374407" target="_blank" rel="noopener noreferrer" class="py-3 px-3 rounded-xl bg-[#059669] hover:bg-[#047857] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-xs">
-                                    <i class="fa-brands fa-whatsapp text-sm"></i><span data-i18n="launchpadSendWa">Send WhatsApp</span>
-                                </a>
-                                <a href="#order-builder" class="py-3 px-3 rounded-xl bg-slate-100 hover:bg-[#2563EB] hover:text-white text-slate-800 border border-slate-200 hover:border-[#2563EB] font-bold text-xs flex items-center justify-center gap-1.5 transition-all">
-                                    <span data-i18n="launchpadCustomize">Customize Details</span><i class="fa-solid fa-arrow-down"></i>
-                                </a>
+                                <a id="launchpadWaBtn" href="https://wa.me/923286374407" target="_blank" rel="noopener noreferrer" class="py-3 px-3 rounded-xl bg-[#059669] hover:bg-[#047857] text-white font-bold text-xs flex items-center justify-center gap-1.5 transition-all shadow-xs"><i class="fa-brands fa-whatsapp text-sm"></i><span data-i18n="launchpadSendWa">Send WhatsApp</span></a>
+                                <a href="#order-builder" class="py-3 px-3 rounded-xl bg-slate-100 hover:bg-[#2563EB] hover:text-white text-slate-800 border border-slate-200 hover:border-[#2563EB] font-bold text-xs flex items-center justify-center gap-1.5 transition-all"><span data-i18n="launchpadCustomize">Customize Details</span><i class="fa-solid fa-arrow-down"></i></a>
                             </div>
                         </div>
                     </div>
@@ -352,7 +302,7 @@
                     </div>
                     <div class="inline-flex items-center p-1.5 rounded-2xl bg-white border border-slate-200 shadow-xs self-start md:self-auto">
                         <button id="btnCurrPKR" onclick="switchPricingCurrency('PKR')" class="px-4 py-2 rounded-xl text-xs font-extrabold bg-[#2563EB] text-white transition-all cursor-pointer">PKR (Rs)</button>
-                        <button id="btnCurrUSD" onclick="switchPricingCurrency('USD')" class="px-4 py-2 rounded-xl text-xs font-extrabold text-slate-600 hover:text-slate-900 transition-all cursor-pointer">USD (\$)</button>
+                        <button id="btnCurrUSD" onclick="switchPricingCurrency('USD')" class="px-4 py-2 rounded-xl text-xs font-extrabold text-slate-600 hover:text-slate-900 transition-all cursor-pointer">USD ($)</button>
                     </div>
                 </div>
 
@@ -532,9 +482,7 @@
                     </div>
                 </div>
             </div>
-        </section>
-
-        <!-- VERIFIED CLIENT REVIEWS -->
+        </section><!-- VERIFIED CLIENT REVIEWS -->
         <section id="reviews-section" class="py-20 architectural-dots border-b border-slate-200">
             <div class="px-4 sm:px-6 lg:px-8 max-w-7xl mx-auto">
                 <div class="text-center max-w-2xl mx-auto mb-12 space-y-3">
@@ -754,11 +702,10 @@
                 </div>
             </div>
         </div>
-    </div>
-
-    <!-- STUDIO UI SCRIPT -->
+        <!-- STUDIO UI SCRIPT -->
     <script>
         document.getElementById('footerYear').textContent = new Date().getFullYear();
+
         let siteLang = 'en', orderMsgLang = 'roman', selectedService = 'Video Editing', selectedUrgency = 'Standard (2–3 Days)', activeProjectFilter = 'All', uploadedMediaDataUrl = '', uploadedMediaType = 'none';
 
         const defaultClientProjects = [
@@ -806,3 +753,335 @@
             document.getElementById('previewModalTitle').textContent = p.title;
             document.getElementById('previewModalClient').textContent = `Delivered for: ${p.client}`;
             document.getElementById('previewModalDesc').textContent = p.desc;
+            document.getElementById('previewModalOrderBtn').onclick = () => { closeProjectPreviewModal(); orderSimilarProject(p.category, p.title); };
+            document.getElementById('projectPreviewModal').classList.replace('hidden', 'flex');
+        }
+
+        function closeProjectPreviewModal() {
+            document.getElementById('projectPreviewModal').classList.replace('flex', 'hidden');
+            document.getElementById('previewModalMedia').innerHTML = '';
+        }
+
+        function filterClientProjects(category) {
+            activeProjectFilter = category;
+            document.querySelectorAll('.proj-filter-btn').forEach(btn => {
+                btn.className = btn.getAttribute('data-filter') === category ? 'proj-filter-btn px-4 py-2 rounded-xl bg-slate-900 text-white font-bold text-xs transition-all cursor-pointer shadow-xs' : 'proj-filter-btn px-4 py-2 rounded-xl bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 font-bold text-xs transition-all cursor-pointer';
+            });
+            renderClientProjects();
+        }
+
+        function orderSimilarProject(category, title) {
+            setLaunchpadService(category);
+            document.getElementById('builderNotes').value = `Mujhe "${title}" jaisa kaam banwana hai.`;
+            generateOrderMessage();
+            document.getElementById('order-builder').scrollIntoView({ behavior: 'smooth' });
+            triggerToast('Similar project selected in Order Builder!');
+        }
+
+        function openUploadProjectModal() { document.getElementById('uploadProjectModal').classList.replace('hidden', 'flex'); }
+        function closeUploadProjectModal() {
+            document.getElementById('uploadProjectModal').classList.replace('flex', 'hidden');
+            document.getElementById('uploadProjectForm').reset();
+            uploadedMediaDataUrl = ''; uploadedMediaType = 'none';
+            document.getElementById('uploadFileLabel').textContent = 'Click to choose Image (JPG/PNG/WebP) or Video (MP4)';
+            const prev = document.getElementById('uploadMediaPreviewContainer');
+            prev.innerHTML = ''; prev.classList.add('hidden');
+        }
+
+        function previewUploadedFile(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+            document.getElementById('uploadFileLabel').textContent = `Selected: ${file.name}`;
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                uploadedMediaDataUrl = e.target.result;
+                const prev = document.getElementById('uploadMediaPreviewContainer');
+                prev.classList.remove('hidden');
+                if (file.type.startsWith('video/')) { uploadedMediaType = 'video'; prev.innerHTML = `<video src="${uploadedMediaDataUrl}" controls muted class="max-h-40 w-full object-cover"></video>`; }
+                else { uploadedMediaType = 'image'; prev.innerHTML = `<img src="${uploadedMediaDataUrl}" alt="Preview" class="max-h-40 w-full object-cover">`; }
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function handleProjectUploadSubmit(event) {
+            event.preventDefault();
+            clientProjectsList.unshift({
+                id: 'proj-' + Date.now(), title: document.getElementById('projInputTitle').value.trim(), client: document.getElementById('projInputClient').value.trim(),
+                category: document.getElementById('projInputCategory').value, badge: document.getElementById('projInputBadge').value.trim() || 'Delivered',
+                desc: document.getElementById('projInputDesc').value.trim(), mediaUrl: uploadedMediaDataUrl, mediaType: uploadedMediaType, isCustom: true
+            });
+            saveClientProjects(); filterClientProjects('All'); closeUploadProjectModal();
+            triggerToast(siteLang === 'en' ? 'Client project published!' : 'کلائنٹ پروجیکٹ اپ لوڈ ہو گیا ہے!');
+        }
+
+        function deleteClientProject(id) {
+            clientProjectsList = clientProjectsList.filter(p => p.id !== id);
+            saveClientProjects(); renderClientProjects(); triggerToast('Uploaded project removed.');
+        }
+
+        const deliverablesMap = {
+            'Video Editing': ['Reels / TikTok / Shorts', 'YouTube Long-Form Video', 'Ads & Commercial Promo', 'Motion Graphics & Subtitles', 'Cinematic Color Grading'],
+            'Graphic Design': ['Brand Logo Design', 'YouTube Thumbnail', 'Business Card & Flyer', 'Packaging & Banner', 'Complete Brand Identity Kit'],
+            'Social Media Posters': ['Instagram / Facebook Post', 'Sale & Offer Poster', 'Event & Festival Flyer', 'Meta / Google Ad Creative', 'Multi-Slide Carousel Pack'],
+            'Web Development': ['Business Website', 'E-Commerce Store', 'Product Landing Page', 'Custom Web App', 'English + Urdu (RTL) Website']
+        };
+        let activeDeliverables = new Set(['Reels / TikTok / Shorts']);
+
+        function triggerToast(message) {
+            const toast = document.getElementById('toastNotification');
+            document.getElementById('toastMessageText').textContent = message;
+            toast.classList.replace('hidden', 'flex');
+            clearTimeout(window.toastTimer);
+            window.toastTimer = setTimeout(() => toast.classList.replace('flex', 'hidden'), 2800);
+        }
+
+        function setLaunchpadService(service) {
+            document.querySelectorAll('.lp-srv-btn').forEach(btn => { btn.className = 'lp-srv-btn py-2.5 px-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 border border-slate-200 font-semibold text-xs text-start flex items-center gap-2 transition-all cursor-pointer'; });
+            const activeBtn = document.getElementById(`lpBtn-${service}`);
+            if (activeBtn) activeBtn.className = 'lp-srv-btn py-2.5 px-3 rounded-xl bg-[#2563EB] text-white font-bold text-xs text-start flex items-center gap-2 transition-all cursor-pointer shadow-xs';
+            setBuilderService(service);
+        }
+
+        function syncLaunchpadToBuilder() { document.getElementById('builderNotes').value = document.getElementById('launchpadQuickNote').value; generateOrderMessage(); }
+        function selectServiceAndScroll(service) { setLaunchpadService(service); document.getElementById('order-builder').scrollIntoView({ behavior: 'smooth' }); }
+        function choosePackageAndScroll(packageLabel, recommendedService) {
+            setLaunchpadService(recommendedService); document.getElementById('builderPackageTier').value = packageLabel; generateOrderMessage();
+            document.getElementById('order-builder').scrollIntoView({ behavior: 'smooth' }); triggerToast(siteLang === 'en' ? 'Package added!' : 'پیکج شامل کر دیا گیا!');
+        }
+
+        function setBuilderService(service) {
+            selectedService = service; document.getElementById('builderMainService').value = service;
+            document.querySelectorAll('.builder-srv-tab').forEach(tab => { tab.className = 'builder-srv-tab p-3 rounded-xl bg-slate-50 hover:bg-slate-100 text-slate-700 border border-slate-200 font-bold text-xs flex flex-col items-center justify-center gap-1.5 text-center transition-all cursor-pointer'; });
+            const activeTab = document.getElementById(`srvTab-${service}`);
+            if (activeTab) activeTab.className = 'builder-srv-tab p-3 rounded-xl bg-[#2563EB] text-white font-bold text-xs flex flex-col items-center justify-center gap-1.5 text-center transition-all cursor-pointer shadow-xs';
+            const list = deliverablesMap[service] || [];
+            activeDeliverables = new Set(list.length ? [list[0]] : []);
+            renderDeliverablesChips(); generateOrderMessage();
+        }
+
+        function renderDeliverablesChips() {
+            const container = document.getElementById('deliverablesChipGrid');
+            const options = deliverablesMap[selectedService] || [];
+            container.innerHTML = options.map(item => {
+                const isSelected = activeDeliverables.has(item);
+                const styles = isSelected ? 'bg-[#2563EB] text-white border-[#2563EB] font-bold shadow-xs' : 'bg-slate-50 text-slate-700 hover:text-slate-900 border-slate-200 hover:border-[#2563EB] font-semibold';
+                return `<button type="button" onclick="toggleDeliverableChip('${item.replace(/'/g, "\\'")}')" class="px-3.5 py-2 rounded-xl border text-xs transition-all flex items-center gap-1.5 cursor-pointer ${styles}"><i class="${isSelected ? 'fa-solid fa-check' : 'fa-solid fa-plus'} text-[10px]"></i><span>${item}</span></button>`;
+            }).join('');
+            document.getElementById('deliverableCounter').textContent = `${activeDeliverables.size} selected`;
+        }
+
+        function toggleDeliverableChip(item) {
+            if (activeDeliverables.has(item)) activeDeliverables.delete(item); else activeDeliverables.add(item);
+            renderDeliverablesChips(); generateOrderMessage();
+        }
+
+        function setDeliveryUrgency(urgency) {
+            selectedUrgency = urgency;
+            const stdBtn = document.getElementById('urgBtn-standard'), expBtn = document.getElementById('urgBtn-express');
+            if (urgency.startsWith('Standard')) { stdBtn.className = 'py-3 px-2.5 rounded-xl bg-blue-50 border border-[#2563EB] text-[#2563EB] font-bold text-xs transition-all cursor-pointer'; expBtn.className = 'py-3 px-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 font-semibold text-xs transition-all cursor-pointer'; }
+            else { expBtn.className = 'py-3 px-2.5 rounded-xl bg-amber-50 border border-amber-500 text-amber-700 font-bold text-xs transition-all cursor-pointer'; stdBtn.className = 'py-3 px-2.5 rounded-xl bg-slate-50 border border-slate-200 text-slate-700 font-semibold text-xs transition-all cursor-pointer'; }
+            generateOrderMessage();
+        }
+
+        function setOrderMsgLang(lang) {
+            orderMsgLang = lang;
+            const r = document.getElementById('msgModeRoman'), e = document.getElementById('msgModeEnglish');
+            if (lang === 'roman') { r.className = 'px-3 py-1.5 rounded-lg bg-[#2563EB] text-white cursor-pointer'; e.className = 'px-3 py-1.5 rounded-lg text-slate-400 hover:text-white cursor-pointer'; }
+            else { e.className = 'px-3 py-1.5 rounded-lg bg-[#2563EB] text-white cursor-pointer'; r.className = 'px-3 py-1.5 rounded-lg text-slate-400 hover:text-white cursor-pointer'; }
+            generateOrderMessage();
+        }
+
+        function generateOrderMessage() {
+            const pkg = document.getElementById('builderPackageTier').value, clientName = document.getElementById('builderClientName').value.trim(), brandName = document.getElementById('builderBrandName').value.trim(), driveLink = document.getElementById('builderDriveLink').value.trim(), notes = document.getElementById('builderNotes').value.trim();
+            const selectedItems = Array.from(activeDeliverables);
+            const deliverablesText = selectedItems.length > 0 ? selectedItems.join(', ') : selectedService;
+            let msg = orderMsgLang === 'roman'
+                ? `Assalam-o-Alaikum FM Edits!\nMain apnay ${brandName ? `brand/contact (${brandName})` : 'project'} ke liye *${selectedService}* banwana chahta hoon.\n• Deliverables: ${deliverablesText}\n• Package / Budget: ${pkg}\n• Delivery Timeline: ${selectedUrgency}${driveLink ? `\n• Drive Link: ${driveLink}` : ''}${notes ? `\n• Project Details: ${notes}` : ''}${clientName ? `\n• Mera Naam: ${clientName}` : ''}\nKindly mujhe iski details aur next steps bata dein. Shukriya!`
+                : `Hello FM Edits!\nI would like to order *${selectedService}* for my ${brandName ? `brand/contact (${brandName})` : 'project'}.\n• Deliverables: ${deliverablesText}\n• Package / Tier: ${pkg}\n• Delivery Timeline: ${selectedUrgency}${driveLink ? `\n• Drive Link: ${driveLink}` : ''}${notes ? `\n• Project Instructions: ${notes}` : ''}${clientName ? `\n• Client Name: ${clientName}` : ''}\nPlease share the details and next steps to get started. Thank you!`;
+
+            document.getElementById('generatedOrderText').value = msg;
+            document.getElementById('launchpadMessagePreview').textContent = msg.replace(/\*/g, '');
+            document.getElementById('miniBarServiceText').textContent = selectedItems.length > 0 ? `${selectedService} • ${selectedItems[0]}` : selectedService;
+            const enc = encodeURIComponent(msg);
+            document.getElementById('btnSendWhatsApp').href = `https://wa.me/923286374407?text=${enc}`;
+            document.getElementById('launchpadWaBtn').href = `https://wa.me/923286374407?text=${enc}`;
+            document.getElementById('btnSendEmail').href = `mailto:fahadmalana712@gmail.com?subject=${encodeURIComponent('New Order for FM Edits: ' + selectedService)}&body=${enc}`;
+        }
+
+        function copyOrderMessageText() {
+            const t = document.getElementById('generatedOrderText'); t.select(); t.setSelectionRange(0, 99999); document.execCommand('copy');
+            triggerToast(siteLang === 'en' ? 'Order message copied!' : 'آرڈر میسج کاپی ہو گیا!');
+        }
+
+        function copyEmailAddress() {
+            const i = document.createElement('input'); i.value = 'fahadmalana712@gmail.com'; document.body.appendChild(i); i.select(); document.execCommand('copy'); document.body.removeChild(i);
+            triggerToast('Email copied: fahadmalana712@gmail.com');
+        }
+
+        function switchPricingCurrency(c) {
+            const p = document.getElementById('btnCurrPKR'), u = document.getElementById('btnCurrUSD');
+            if (c === 'PKR') { p.className = 'px-4 py-2 rounded-xl text-xs font-extrabold bg-[#2563EB] text-white cursor-pointer'; u.className = 'px-4 py-2 rounded-xl text-xs font-extrabold text-slate-600 cursor-pointer'; document.getElementById('pricePkg1').textContent = 'Rs 3,500'; document.getElementById('pricePkg2').textContent = 'Rs 12,000'; document.getElementById('pricePkg3').textContent = 'Rs 25,000'; }
+            else { u.className = 'px-4 py-2 rounded-xl text-xs font-extrabold bg-[#2563EB] text-white cursor-pointer'; p.className = 'px-4 py-2 rounded-xl text-xs font-extrabold text-slate-600 cursor-pointer'; document.getElementById('pricePkg1').textContent = '$15'; document.getElementById('pricePkg2').textContent = '$45'; document.getElementById('pricePkg3').textContent = '$95'; }
+        }
+
+        function toggleFaqItem(idx) {
+            const ans = document.querySelectorAll('.faq-answer'), icons = document.querySelectorAll('.faq-icon');
+            ans.forEach((a, i) => { if (i === idx) { a.classList.toggle('hidden'); icons[i].classList.toggle('rotate-180'); } else { a.classList.add('hidden'); icons[i].classList.remove('rotate-180'); } });
+        }
+
+        const i18nData = {
+            en: { brandSub: 'Creative Production Studio', navServices: 'Services', navProjects: 'Client Projects', navProcess: 'How It Works', navPackages: 'Packages', navOrderBuilder: 'Order Now', navReviews: 'Reviews', navFaq: 'FAQ', navContact: 'Contact', btnClientLogin: 'Client Login', headerStartOrder: 'Start Order' },
+            ur: { brandSub: 'کریئیٹو پروڈکشن اسٹوڈیو', navServices: 'سروسز', navProjects: 'کلائنٹ پروجیکٹس', navProcess: 'طریقہ کار', navPackages: 'پیکجز', navOrderBuilder: 'آرڈر کریں', navReviews: 'ریویوز', navFaq: 'سوالات', navContact: 'رابطہ کریں', btnClientLogin: 'کلائنٹ لاگ ان', headerStartOrder: 'آرڈر شروع کریں' }
+        };
+
+        function toggleSiteLanguage() {
+            siteLang = siteLang === 'en' ? 'ur' : 'en';
+            document.documentElement.lang = siteLang; document.documentElement.dir = siteLang === 'ur' ? 'rtl' : 'ltr';
+            document.getElementById('langToggleText').textContent = siteLang === 'en' ? 'اردو' : 'English';
+            const d = i18nData[siteLang];
+            document.querySelectorAll('[data-i18n]').forEach(el => { const k = el.getAttribute('data-i18n'); if (d[k]) el.innerHTML = d[k]; });
+        }
+
+        function toggleMobileNav() { document.getElementById('mobileNavDrawer').classList.toggle('hidden'); }
+        function closeMobileNav() { document.getElementById('mobileNavDrawer').classList.add('hidden'); }
+
+        renderClientProjects(); renderDeliverablesChips(); generateOrderMessage();
+    </script>
+
+    <!-- FIREBASE AUTH & FIRESTORE SCRIPT (WITH YOUR REAL KEYS) -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+        import { getAuth, GoogleAuthProvider, signInWithPopup, signInWithEmailAndPassword, createUserWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js";
+        import { getFirestore, collection, addDoc, query, where, orderBy, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyAg9GSgZMOn-fD6NRITssdkpgReh10pm48",
+            authDomain: "fm-edits-b189f.firebaseapp.com",
+            projectId: "fm-edits-b189f",
+            storageBucket: "fm-edits-b189f.firebasestorage.app",
+            messagingSenderId: "832472616974",
+            appId: "1:832472616974:web:86789f13a73cd08f7a2c5f",
+            measurementId: "G-118SZ19291"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const auth = getAuth(app);
+        const db = getFirestore(app);
+        const googleProvider = new GoogleAuthProvider();
+
+        let currentUser = null, authMode = 'login', unsubscribeOrders = null;
+
+        window.openAuthModal = () => { const m = document.getElementById('authModal'); m.classList.remove('hidden'); m.classList.add('flex'); };
+        window.closeAuthModal = () => { const m = document.getElementById('authModal'); m.classList.add('hidden'); m.classList.remove('flex'); };
+        window.setAuthMode = (mode) => { authMode = mode; };
+
+        window.loginWithGoogle = async () => {
+            try {
+                await signInWithPopup(auth, googleProvider);
+                closeAuthModal();
+                triggerToast('Signed in with Google!');
+            } catch (err) {
+                alert('Google Login Error: ' + err.message);
+            }
+        };
+
+        document.getElementById('emailAuthForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const email = document.getElementById('authEmail').value;
+            const pass = document.getElementById('authPassword').value;
+            try {
+                if (authMode === 'login') await signInWithEmailAndPassword(auth, email, pass);
+                else await createUserWithEmailAndPassword(auth, email, pass);
+                closeAuthModal();
+                triggerToast('Signed in successfully!');
+            } catch (err) {
+                alert('Auth Error: ' + err.message);
+            }
+        });
+
+        window.logoutUser = async () => { await signOut(auth); triggerToast('Signed out.'); };
+
+        onAuthStateChanged(auth, (user) => {
+            currentUser = user;
+            const nav = document.getElementById('auth-nav'), badge = document.getElementById('user-badge');
+            if (user) {
+                const name = user.displayName || user.email.split('@')[0];
+                nav.innerHTML = `<span class="text-xs font-bold text-slate-800 hidden sm:inline">${name}</span><button onclick="logoutUser()" class="px-3 py-2 rounded-xl bg-rose-50 hover:bg-rose-100 text-rose-600 text-xs font-bold cursor-pointer">Log Out</button>`;
+                badge.textContent = user.email;
+                badge.className = "text-[11px] bg-blue-50 text-[#2563EB] px-2.5 py-1 rounded-full font-bold";
+                if (!document.getElementById('builderClientName').value) { document.getElementById('builderClientName').value = name; generateOrderMessage(); }
+                loadMyOrders(user.uid);
+            } else {
+                nav.innerHTML = `<button onclick="openAuthModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-display font-bold text-xs sm:text-sm transition-all cursor-pointer shadow-xs"><i class="fa-solid fa-user-lock text-blue-400"></i><span>Client Login</span></button>`;
+                badge.textContent = "Guest Mode";
+                badge.className = "text-[11px] bg-slate-100 text-slate-600 px-2.5 py-1 rounded-full font-bold";
+                if (unsubscribeOrders) unsubscribeOrders();
+                document.getElementById('ordersList').innerHTML = `<p class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">Log in with Gmail or Email to securely save and track your private FM Edits orders here.</p>`;
+            }
+        });
+
+        window.saveOrderToFirebase = async () => {
+            if (!currentUser) { openAuthModal(); return; }
+            const service = document.getElementById('builderMainService').value;
+            const pkg = document.getElementById('builderPackageTier').value;
+            const clientName = document.getElementById('builderClientName').value.trim();
+            const contact = document.getElementById('builderBrandName').value.trim();
+            const driveLink = document.getElementById('builderDriveLink').value.trim();
+            const notes = document.getElementById('builderNotes').value.trim();
+            const fullMessage = document.getElementById('generatedOrderText').value;
+
+            try {
+                await addDoc(collection(db, "orders"), {
+                    userId: currentUser.uid, userEmail: currentUser.email, clientName, service, packageTier: pkg,
+                    contact, driveLink, notes, fullMessage, status: "Pending Review", createdAt: serverTimestamp()
+                });
+                triggerToast('Order saved to your FM Edits account!');
+            } catch (err) {
+                alert('Error saving order: ' + err.message);
+            }
+        };
+
+        function loadMyOrders(uid) {
+            const q = query(collection(db, "orders"), where("userId", "==", uid), orderBy("createdAt", "desc"));
+            unsubscribeOrders = onSnapshot(q, (snap) => {
+                const list = document.getElementById('ordersList');
+                if (snap.empty) { list.innerHTML = `<p class="bg-slate-50 p-3.5 rounded-xl border border-slate-200/80">No saved orders yet. Click "Save Order to My Account" above to save one.</p>`; return; }
+                list.innerHTML = '';
+                snap.forEach(doc => {
+                    const o = doc.data();
+                    list.innerHTML += `<div class="p-3.5 rounded-xl border border-slate-200 bg-slate-50"><div class="flex justify-between items-center font-bold text-slate-900"><span>${o.service}</span><span class="text-[10px] bg-amber-100 text-amber-800 px-2 py-0.5 rounded-full">${o.status}</span></div><p class="text-[11px] text-slate-600 mt-1 line-clamp-2">${o.notes || o.packageTier}</p></div>`;
+                });
+            }, (err) => { console.log("Orders listener note:", err.message); });
+        }
+
+        document.getElementById('reviewForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!currentUser) { openAuthModal(); return; }
+            const rating = parseInt(document.getElementById('reviewRating').value);
+            const text = document.getElementById('reviewText').value.trim();
+            if (!text) return;
+            try {
+                await addDoc(collection(db, "reviews"), {
+                    userId: currentUser.uid, userName: currentUser.displayName || currentUser.email.split('@')[0],
+                    rating, text, createdAt: serverTimestamp()
+                });
+                document.getElementById('reviewText').value = '';
+                triggerToast('Thank you! Your verified review is live.');
+            } catch (err) { alert('Error posting review: ' + err.message); }
+        });
+
+        const revQuery = query(collection(db, "reviews"), orderBy("createdAt", "desc"));
+        onSnapshot(revQuery, (snap) => {
+            const list = document.getElementById('reviewsList');
+            if (snap.empty) { list.innerHTML = `<p class="text-sm text-slate-400 col-span-3">No reviews yet. Sign in and be the first verified client to review FM Edits!</p>`; return; }
+            list.innerHTML = '';
+            snap.forEach(doc => {
+                const r = doc.data();
+                const stars = '★'.repeat(r.rating) + '☆'.repeat(5 - r.rating);
+                list.innerHTML += `<div class="p-5 rounded-2xl border border-slate-200 bg-slate-50 space-y-2"><div class="flex items-center justify-between"><span class="font-display font-bold text-sm text-slate-900">${r.userName}</span><span class="text-amber-500 text-sm">${stars}</span></div><p class="text-xs sm:text-sm text-slate-600 leading-relaxed">"${r.text}"</p></div>`;
+            });
+        }, (err) => { console.log("Reviews listener note:", err.message); });
+    </script>
+</body>
+</html>
+    </div>
